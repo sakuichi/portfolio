@@ -4,6 +4,15 @@
 // unityroom の作品はアイコンを images/thumbs/ にコピーして使っている。
 window.WORKS = [
   {
+    title: "ネコと和解せよ 〜猫が来るまでの7日間〜",
+    category: "game",
+    platform: "ブラウザ",
+    url: "https://sakuichi.github.io/neko-wakai/",
+    thumb: "https://sakuichi.github.io/neko-wakai/ogp.png?v=2",
+    description: "野良猫が膝に乗ってくれるまで、7日間。ネコのサインを読みとって、少しずつ仲良くなって、ネコと和解せよ。",
+    date: "2026-11-29",
+  },
+  {
     title: "回文ケンカゴマ",
     category: "game",
     platform: "ブラウザ",
