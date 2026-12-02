@@ -32,6 +32,14 @@ msedge --headless --hide-scrollbars --window-size=1200,630 --screenshot=ogp.png 
 
 ファビコンの作り直し: `tools/favicon.html` を同じ方法で 512x512 に撮影し、48px（`icon-48.png`、検索結果用）・192px（`icon-192.png`）・180px（`apple-touch-icon.png`、iPhone のホーム画面用）に縮小して `images/icons/` に置く（Windows PowerShell の System.Drawing で縮小した）。
 
+## ブラウザのキャッシュ対策（版番号）
+
+GitHub Pages は各ファイルを `cache-control: max-age=600` で配信するので、スマホの Safari などに古い JS が残り、新しい `index.html` と混ざることがある（2026-12-02、ツール欄が空になった件）。
+
+- `index.html` が読み込む自前の JS・CSS には、すべて同じ版番号 `?v=YYYYMMDD` を付ける。
+- **`data/` `js/` `css/` のどれかを変えたら、版番号を変更日に更新する**（作品の追加も含む）。
+- 付け忘れ・番号のずれは `tests/cache-bust.test.js` が検出する。
+
 ## 検索エンジン向けの設定
 
 - `index.html` に title・description・canonical（`https://sakuichi.github.io/portfolio/`）を指定している。
