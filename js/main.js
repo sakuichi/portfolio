@@ -136,6 +136,7 @@
 
   renderWorkList("latest-list", latestWorks(works, 3));
   renderWorkList("game-list", worksByCategory(works, "game"));
+  renderWorkList("tool-list", worksByCategory(works, "tool"));
   renderWorkList("web-list", worksByCategory(works, "web"));
   renderHistory(history);
   setupShare();

@@ -4,6 +4,15 @@
 // unityroom の作品はアイコンを images/thumbs/ にコピーして使っている。
 window.WORKS = [
   {
+    title: "やるぞリスト",
+    category: "tool",
+    platform: "ブラウザ",
+    url: "https://sakuichi.github.io/yaruzo-list/",
+    thumb: "https://sakuichi.github.io/yaruzo-list/og.png",
+    description: "すきま時間に、やりたいことをひとつ。ブラウザだけで使える、やりたいことリスト。データはあなたの端末の中だけ。",
+    date: "2026-12-02",
+  },
+  {
     title: "ネコと和解せよ 〜猫が来るまでの7日間〜",
     category: "game",
     platform: "ブラウザ",

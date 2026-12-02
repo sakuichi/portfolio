@@ -6,6 +6,7 @@
 
   const CATEGORY_LABELS = {
     game: "ゲーム",
+    tool: "ツール",
     web: "Webサイト",
   };
 

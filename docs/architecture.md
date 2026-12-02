@@ -45,7 +45,7 @@ msedge --headless --hide-scrollbars --window-size=1200,630 --screenshot=ogp.png 
 | キー | 内容 | 例 |
 |---|---|---|
 | `title` | 作品名 | `"ねこ積みタワー"` |
-| `category` | `"game"` または `"web"` | `"game"` |
+| `category` | `"game"`（ゲーム）・`"tool"`（ツール）・`"web"`（Webサイト）のどれか。欄は `index.html` の `game-list`・`tool-list`・`web-list` | `"game"` |
 | `platform` | 表示用の置き場所名 | `"unityroom"` / `"ブラウザ"` |
 | `url` | 遊ぶ・見るためのURL | `"https://unityroom.com/games/xxxx"` |
 | `thumb` | サムネイル画像のURLまたはパス（空ならNO IMAGE表示）。GitHub Pagesの作品はOGP画像（1200x630）を直接参照、unityroomの作品はアイコンを `images/thumbs/` にコピー | `"https://sakuichi.github.io/kusha-poi/ogp.png"` |

@@ -68,6 +68,13 @@ test("buildHistory: 作品公開とお知らせを新しい順に混ぜる", () 
   ]);
 });
 
+test("buildHistory: ツールの公開は「ツール『〜』を公開しました」と書く", () => {
+  const works = [{ title: "ツールC", category: "tool", date: "2026-12-02" }];
+  assert.deepEqual(buildHistory(works, []), [
+    { date: "2026-12-02", text: "ツール『ツールC』を公開しました" },
+  ]);
+});
+
 test("buildShareUrls: X・LINE・Bluesky の共有URLを、文言とURLをエンコードして組み立てる", () => {
   const urls = buildShareUrls("https://example.com/a b/", "遊んで&笑える");
   assert.equal(
