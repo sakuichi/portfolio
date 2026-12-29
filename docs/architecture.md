@@ -13,7 +13,7 @@ flowchart LR
   M["HTMLへの描画<br>js/main.js"] --> I
   I["トップページ<br>index.html"]
   C["見た目<br>css/style.css"] --> I
-  T["サムネイル画像<br>GitHub Pages作品：各作品のOGP画像（sakuichi.github.io/各リポジトリ/）<br>unityroom作品：images/thumbs/"] --> I
+  T["サムネイル画像<br>GitHub Pages・Cloudflare Pages作品：各作品のOGP画像（sakuichi.github.io/各リポジトリ/、mosha-ren.pages.dev）<br>unityroom作品：images/thumbs/"] --> I
   I -->|外部リンク| U["unityroom の各作品"]
   I -->|外部リンク| S["Web作品の各URL"]
   I -->|"共有ボタン（押したときだけ）"| SNS["X・LINE・Bluesky・note の投稿画面<br>／リンクのコピー／端末の共有メニュー"]
@@ -56,7 +56,7 @@ GitHub Pages は各ファイルを `cache-control: max-age=600` で配信する�
 | `category` | `"game"`（ゲーム）・`"tool"`（ツール）・`"web"`（Webサイト）のどれか。欄は `index.html` の `game-list`・`tool-list`・`web-list` | `"game"` |
 | `platform` | 表示用の置き場所名 | `"unityroom"` / `"ブラウザ"` |
 | `url` | 遊ぶ・見るためのURL | `"https://unityroom.com/games/xxxx"` |
-| `thumb` | サムネイル画像のURLまたはパス（空ならNO IMAGE表示）。GitHub Pagesの作品はOGP画像（1200x630）を直接参照、unityroomの作品はアイコンを `images/thumbs/` にコピー | `"https://sakuichi.github.io/kusha-poi/ogp.png"` |
+| `thumb` | サムネイル画像のURLまたはパス（空ならNO IMAGE表示）。GitHub Pages・Cloudflare Pagesの作品はOGP画像（1200x630）を直接参照、unityroomの作品はアイコンを `images/thumbs/` にコピー | `"https://sakuichi.github.io/kusha-poi/ogp.png"` |
 | `description` | ひとこと紹介 | `"ねこを積むだけ。"` |
 | `date` | 公開日 `YYYY-MM-DD` | `"2026-10-20"` |
 

@@ -1,8 +1,17 @@
 // 作品データ。新しい作品を出したらここに1件追加するだけでOK。
 // 公開日(date)から30日間は自動で NEW! が付き、更新履歴にも自動で載る。
-// サムネイルは GitHub Pages の作品は OGP 画像（1200x630）を直接参照、
+// サムネイルは GitHub Pages・Cloudflare Pages の作品は OGP 画像（1200x630）を直接参照、
 // unityroom の作品はアイコンを images/thumbs/ にコピーして使っている。
 window.WORKS = [
+  {
+    title: "模写練",
+    category: "tool",
+    platform: "ブラウザ",
+    url: "https://mosha-ren.pages.dev/",
+    thumb: "https://mosha-ren.pages.dev/og.png",
+    description: "お手本の絵と並べて描いて、重ねてずれを色で確かめる、模写の練習アプリ。登録不要で、描いた絵は端末の中だけに保存されます。",
+    date: "2026-12-30",
+  },
   {
     title: "やるぞリスト",
     category: "tool",
